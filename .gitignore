@@ -1,0 +1,7 @@
+data/
+output/
+.Rhistory
+.RData
+.Rproj.user/
+.Renviron
+Rplots.pdf
